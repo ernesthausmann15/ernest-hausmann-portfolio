@@ -84,7 +84,7 @@ export const DATA = {
   description:
     "AI automation and integrations engineer. I build automation systems in n8n, Make and Zapier, connect AI to the tools a business already runs, and keep customer data safe while it runs.",
   summary:
-    "I'm an AI automation and integrations engineer and the founder of [Vrymdor](https://vrymdor.com). I build the systems that connect AI to the tools a business already runs: workflows in n8n, Make and Zapier, the APIs, webhooks and OAuth flows behind them, and the checks that keep customer data out of AI models.\n\nAs Vrymdor's only builder, I designed and launched the Vrymdor AI Node, a privacy layer that removes personal data and secret keys before an AI model reads them, and I built its integrations myself: an n8n community node on npm, apps for Make and Zapier, and an MCP server on PyPI and the official MCP Registry. I took each one through the platform's own review, turned the reviewers' feedback into fixes, and backed every submission with automated tests against a live node. I build with AI coding agents (Claude Code), and I own the design, the debugging and the result.\n\nI also work in IT systems at Loup Power District and study cybersecurity at Central Community College. I was a team captain on a national championship football team, and I bring the same habits to customer and engineering work: clear communication, ownership and steady execution.",
+    "I'm an AI automation and integrations engineer and the founder of [Vrymdor](https://vrymdor.com). I build the systems that connect AI to the tools a business already runs: workflows in n8n, Make and Zapier, the APIs, webhooks and OAuth flows behind them, and the checks that keep customer data out of AI models.\n\nAs Vrymdor's only builder, I designed and launched the Vrymdor AI Node, a privacy layer that removes personal data and secret keys before an AI model reads them, and I built its integrations myself: an n8n community node on npm, apps for Make and Zapier, and an MCP server on PyPI and the official MCP Registry. I took each one through the platform's own review, turned the reviewers' feedback into fixes, and backed every submission with automated tests against a live node. I build with AI coding agents (Claude Code), and I own the design, the debugging and the result.\n\nI completed an IT systems and infrastructure internship at Loup Power District (June to November 2026) and study cybersecurity at Central Community College. I was a team captain on a national championship football team, and I bring the same habits to customer and engineering work: clear communication, ownership and steady execution.",
   avatarUrl: "/logos/vrymdor.png",
   resumeUrl: "/resume/",
   navbar: [
@@ -206,7 +206,7 @@ export const DATA = {
       title: "IT Systems & Infrastructure Intern",
       logoUrl: "/logos/loup.png",
       start: "Jun 2026",
-      end: "Present",
+      end: "Nov 2026",
       bullets: [
         "Improved internal operational interfaces and workstation provisioning workflows to raise usability and system reliability for technical staff.",
         "Collaborated on security gateway configuration (SEL-3620/3622) and systems architecture documentation to support clearer technical handoffs and stronger endpoint performance.",
