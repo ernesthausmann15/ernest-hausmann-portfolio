@@ -13,7 +13,16 @@ export const metadata: Metadata = {
 };
 
 const RESUME_SUMMARY =
-  "Software developer who builds web applications, APIs and AI integrations. At Vrymdor I designed and shipped a production product with AI coding agents (Claude Code), holding the code to my own specs, code reviews and automated tests, and I can explain and debug every part of it. Built React, Next.js and TypeScript apps in the FES Institute bootcamp. Seeking software developer roles, with a long term focus on AI integrations.";
+  "I build web applications, APIs and AI integrations. At FES Institute I built React, Next.js and TypeScript projects, including the Skinstric virtual internship. At Vrymdor I designed and shipped a production product with AI coding agents (Claude Code), holding the code to my own specs, code reviews and automated tests, and I can explain and debug every part of it. I learn new tools fast and want to grow as a developer on a team that ships real software.";
+
+// The printed resume's skills, matching the PDF; the website lists every skill with icons.
+const RESUME_SKILLS = [
+  { category: "Languages", items: "TypeScript, JavaScript, Python, SQL, HTML, CSS" },
+  { category: "Frameworks", items: "React, Next.js, Node.js, Express, Redux, Tailwind CSS, FastAPI" },
+  { category: "Data and APIs", items: "PostgreSQL, Supabase, Firebase, REST APIs, webhooks, OAuth 2.0, Stripe" },
+  { category: "Testing and Tools", items: "pytest, Node test runner, Git, Docker, CI/CD (GitHub Actions), Linux, Render, Vercel" },
+  { category: "AI and Automation", items: "Claude Code, Claude API, n8n, Make, Zapier" },
+];
 
 function Heading({ children }: { children: React.ReactNode }) {
   return (
@@ -25,9 +34,11 @@ function Heading({ children }: { children: React.ReactNode }) {
 
 function Row({ left, right }: { left: React.ReactNode; right: React.ReactNode }) {
   return (
-    <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-      <div className="font-semibold">{left}</div>
-      <div className="text-sm tabular-nums text-muted-foreground print:text-[10.5px] print:text-black">{right}</div>
+    <div className="flex items-baseline justify-between gap-x-4">
+      <div className="min-w-0 font-semibold">{left}</div>
+      <div className="shrink-0 whitespace-nowrap text-sm tabular-nums text-muted-foreground print:text-[10.5px] print:text-black">
+        {right}
+      </div>
     </div>
   );
 }
@@ -36,10 +47,6 @@ export default function ResumePage() {
   const featured = DATA.projects.filter((p) =>
     ["Summarist", "Skinstric"].includes(p.title)
   );
-  const skillLine = DATA.skills.map((g) => ({
-    category: g.category,
-    items: g.items.map((i) => i.name).join(", "),
-  }));
 
   return (
     <main id="content" className="mx-auto flex max-w-2xl flex-col gap-8 px-6 pt-28 text-[15px] leading-relaxed print:max-w-none print:gap-3 print:p-0 print:text-[10.5px] print:leading-snug">
@@ -83,7 +90,7 @@ export default function ResumePage() {
         <Heading>Experience</Heading>
         {DATA.work.map((w) => (
           <div key={w.company} className="flex flex-col gap-1 break-inside-avoid">
-            <Row left={w.company} right={`${w.start} - ${w.end}`} />
+            <Row left={w.company} right={`${w.start} to ${w.end}`} />
             <Row
               left={<span className="font-normal italic">{w.title}</span>}
               right={w.location}
@@ -131,9 +138,8 @@ export default function ResumePage() {
                   {e.school}, <span className="font-normal italic">{e.degree}</span>
                 </>
               }
-              right={e.start ? `${e.start} - ${e.end}` : e.end}
+              right={e.start ? `${e.start} to ${e.end}` : e.end}
             />
-            {e.detail && <p className="text-sm text-muted-foreground print:hidden">{e.detail}</p>}
           </div>
         ))}
       </section>
@@ -141,7 +147,7 @@ export default function ResumePage() {
       <section className="flex flex-col gap-2">
         <Heading>Skills</Heading>
         <ul className="space-y-1">
-          {skillLine.map((s) => (
+          {RESUME_SKILLS.map((s) => (
             <li key={s.category}>
               <span className="font-semibold">{s.category}: </span>
               {s.items}

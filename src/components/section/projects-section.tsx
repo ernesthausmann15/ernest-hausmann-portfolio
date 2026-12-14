@@ -11,11 +11,15 @@ export default function ProjectsSection() {
       <SectionHeading
         label="Projects"
         title="Things I've built and shipped"
-        description="AI products come first: Vrymdor, then AI products I built beyond it, then full-stack work from my internships and bootcamp. Every project is live."
+        description="A production AI service I built and run, and two apps from my FES Institute virtual internships. Every project is live."
       />
       <div className="mx-auto grid max-w-[800px] grid-cols-1 gap-4 sm:grid-cols-2">
         {DATA.projects.map((project, id) => (
-          <BlurFade key={project.title} delay={BLUR_FADE_DELAY * 12 + id * 0.05} className="h-full">
+          <BlurFade
+            key={project.title}
+            delay={BLUR_FADE_DELAY * 12 + id * 0.05}
+            className={id === 0 ? "h-full sm:col-span-2" : "h-full"}
+          >
             <ProjectCard project={project} />
           </BlurFade>
         ))}

@@ -41,7 +41,7 @@ export default function WorkSection() {
               </div>
               <div className="flex flex-none items-center gap-1 text-right text-xs tabular-nums text-muted-foreground">
                 <span>
-                  {work.start} - {work.end}
+                  {work.start} to {work.end}
                 </span>
               </div>
             </div>

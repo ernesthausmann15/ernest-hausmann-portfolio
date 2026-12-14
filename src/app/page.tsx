@@ -189,7 +189,7 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="flex-none pt-0.5 text-right text-xs tabular-nums text-muted-foreground">
-                    {education.start ? `${education.start} - ${education.end}` : education.end}
+                    {education.start ? `${education.start} to ${education.end}` : education.end}
                   </div>
                 </a>
               </BlurFade>
