@@ -8,12 +8,12 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Resume",
-  description: `Resume of ${DATA.name}, AI Automation and Integrations Engineer and Founder of Vrymdor.`,
+  description: `Resume of ${DATA.name}, software developer and founder of Vrymdor.`,
   alternates: { canonical: "/resume/" },
 };
 
 const RESUME_SUMMARY =
-  "AI automation and integrations engineer. Built the n8n, Make, Zapier and MCP integrations for the Vrymdor AI Node, a privacy layer for AI I launched solo with AI coding agents, and took each through the platform's own review. Works across APIs, webhooks, OAuth 2.0 and testing against live systems. Seeking AI Automation, Solutions and Integrations Engineer roles.";
+  "Software developer who builds web applications, APIs and AI integrations. At Vrymdor I designed and shipped a production product with AI coding agents (Claude Code), holding the code to my own specs, code reviews and automated tests, and I can explain and debug every part of it. Built React, Next.js and TypeScript apps in the FES Institute bootcamp. Seeking software developer roles, with a long term focus on AI integrations.";
 
 function Heading({ children }: { children: React.ReactNode }) {
   return (
@@ -34,7 +34,7 @@ function Row({ left, right }: { left: React.ReactNode; right: React.ReactNode })
 
 export default function ResumePage() {
   const featured = DATA.projects.filter((p) =>
-    ["Vrymdor n8n Community Node", "Make and Zapier Apps", "Vrymdor MCP Server"].includes(p.title)
+    ["Summarist", "Skinstric", "Vrymdor Pathway Coach"].includes(p.title)
   );
   const skillLine = DATA.skills.map((g) => ({
     category: g.category,

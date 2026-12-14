@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
   variable: "--font-mono",
 });
 
-const TITLE = `${DATA.name} | AI Automation & Integrations Engineer`;
+const TITLE = `${DATA.name} | Software Developer, AI Integrations`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     "Ernest Hausmann",
     "Vrymdor",
     "Founder",
+    "Software Developer",
+    "Software Engineer",
+    "React",
     "AI Automation Engineer",
     "Integrations Engineer",
     "Solutions Engineer",

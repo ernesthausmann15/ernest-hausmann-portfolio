@@ -80,11 +80,11 @@ export const DATA = {
   url: "https://ernesthausmann.dev",
   location: "Columbus, Nebraska",
   locationLink: "https://www.google.com/maps/place/Columbus,+NE",
-  role: "AI Automation & Integrations Engineer · Founder of Vrymdor",
+  role: "Software Developer · AI Integrations · Founder of Vrymdor",
   description:
-    "AI automation and integrations engineer. I build automation systems in n8n, Make and Zapier, connect AI to the tools a business already runs, and keep customer data safe while it runs.",
+    "Software developer who builds AI integrations and automations. I write TypeScript, Python and React, ship APIs and integrations backed by automated tests, and keep customer data safe when AI reads it.",
   summary:
-    "I'm an AI automation and integrations engineer and the founder of [Vrymdor](https://vrymdor.com). I build the systems that connect AI to the tools a business already runs: workflows in n8n, Make and Zapier, the APIs, webhooks and OAuth flows behind them, and the checks that keep customer data out of AI models.\n\nAs Vrymdor's only builder, I designed and launched the Vrymdor AI Node, a privacy layer that removes personal data and secret keys before an AI model reads them, and I built its integrations myself: an n8n community node on npm, apps for Make and Zapier, and an MCP server on PyPI and the official MCP Registry. I took each one through the platform's own review, turned the reviewers' feedback into fixes, and backed every submission with automated tests against a live node. I build with AI coding agents (Claude Code), and I own the design, the debugging and the result.\n\nI completed an IT systems and infrastructure internship at Loup Power District (June to November 2026) and study cybersecurity at Central Community College. I was a team captain on a national championship football team, and I bring the same habits to customer and engineering work: clear communication, ownership and steady execution.",
+    "I'm a software developer and the founder of [Vrymdor](https://vrymdor.com). I build web applications, APIs and the integrations that connect AI to the tools a business already runs, and I'm working toward a career in AI integrations.\n\nAs Vrymdor's only builder, I designed and launched the Vrymdor AI Node, a Python service that removes personal data and secret keys before an AI model reads them, with REST APIs, short lived tokens and an audit record of every run. I built its integrations myself: an n8n community node in TypeScript on npm, apps for Make and Zapier, and a Python MCP server on PyPI and the official MCP Registry. I took each one through the platform's own review and backed every release with automated tests. I build with AI coding agents (Claude Code), and I own the design, the code review, the debugging and the result.\n\nBefore Vrymdor I completed the FES Institute frontend bootcamp, building React, Next.js and TypeScript apps such as Summarist and Skinstric, and an IT systems and infrastructure internship at Loup Power District (June to November 2026). I was a team captain on a national championship football team, and I bring the same habits to engineering work: clear communication, ownership and steady execution.",
   avatarUrl: "/logos/vrymdor.png",
   resumeUrl: "/resume/",
   navbar: [
@@ -173,14 +173,14 @@ export const DATA = {
       company: "Vrymdor (Vrymnox Systems LLC)",
       href: "https://vrymdor.com",
       location: "Nebraska",
-      title: "Founder & AI Automation Engineer",
+      title: "Founder & Software Developer",
       // The printed resume's shorter list (one page); the site shows every bullet.
       resumeBullets: [
-        "Took Vrymdor from idea to public launch as the only builder, using AI coding agents (Claude Code) held to my own specs, reviews and tests.",
-        "Built the Vrymdor AI Node, a privacy layer that removes personal data and secret keys before an AI model reads them, with agent identity, short lived tokens and an audit trail.",
-        "Shipped its integrations: an n8n community node on npm, Make and Zapier apps, and an MCP server on PyPI and the official MCP Registry.",
-        "Took each through the platform's review: relaunched the n8n node after its first rejection, and resolved all 14 items of Make's review with an OAuth 2.0 client credentials connection.",
-        "Built a pre-submission check that runs each platform's own validation and sends each app's real requests to a live node, with a regression test for every bug found.",
+        "Designed and launched Vrymdor as the only builder, owning product, engineering and release, using AI coding agents (Claude Code) held to my own specs, code reviews and automated tests.",
+        "Built the Vrymdor AI Node, a privacy service that removes personal data and secret keys before an AI model reads them, with REST APIs, short lived tokens, policy checks and an audit record of every run (Python, PostgreSQL, Docker).",
+        "Shipped its integrations: an n8n community node in TypeScript on npm, Make and Zapier apps with OAuth 2.0, and a Python MCP server on PyPI and the official MCP Registry.",
+        "Took each through the platform's own review, resolving all 14 items of Make's review, and built self-serve sign-up and billing with Stripe.",
+        "Wrote automated tests with pytest and Node's built-in test runner, and added a regression test for every bug found, such as an n8n crash on older versions and a Make request body sent as a quoted string.",
       ],
       logoUrl: "/logos/vrymdor.png",
       start: "Oct 2026",
@@ -228,10 +228,10 @@ export const DATA = {
     {
       school: "Central Community College",
       href: "https://www.cccneb.edu",
-      degree: "Certificate in Cybersecurity, in progress",
+      degree: "Cybersecurity certificate coursework",
       logoUrl: "/logos/cccneb.png",
       start: "",
-      end: "Expected May 2027",
+      end: "In progress",
       detail:
         "Coursework in Python programming, Linux server administration and network security architecture.",
     },
@@ -245,7 +245,7 @@ export const DATA = {
       detail: "",
     },
     {
-      school: "University of Nebraska–Lincoln",
+      school: "University of Nebraska-Lincoln",
       href: "https://www.unl.edu",
       degree: "Undergraduate Coursework",
       logoUrl: "/logos/unl.png",
@@ -257,35 +257,12 @@ export const DATA = {
 
   skills: [
     {
-      category: "Automation & Integrations",
-      items: [
-        { name: "n8n (Workflows and Custom Nodes)", icon: Workflow },
-        { name: "Make (Custom Apps)", icon: SiMake },
-        { name: "Zapier (Platform CLI Apps)", icon: SiZapier },
-        { name: "REST APIs and Webhooks", icon: Network },
-        { name: "OAuth 2.0", icon: KeyRound },
-        { name: "MCP Servers", icon: Network },
-        { name: "Integration Testing", icon: Activity },
-      ],
-    },
-    {
-      category: "AI Engineering",
-      items: [
-        { name: "Claude Code and AI Coding Agents", icon: Bot },
-        { name: "Claude API", icon: SiAnthropic },
-        { name: "OpenAI API", icon: Icons.openai },
-        { name: "Agents and Tool Use", icon: BrainCircuit },
-        { name: "AI Privacy and Data Masking", icon: ShieldCheck },
-        { name: "AI Evaluation and Regression Tests", icon: Activity },
-        { name: "Vision and Multimodal Pipelines", icon: Clapperboard },
-      ],
-    },
-    {
       category: "Languages & Frameworks",
       items: [
         { name: "TypeScript", icon: SiTypescript },
         { name: "JavaScript", icon: SiJavascript },
         { name: "Python", icon: SiPython },
+        { name: "SQL", icon: SiPostgresql },
         { name: "React", icon: SiReact },
         { name: "Next.js", icon: SiNextdotjs },
         { name: "Node.js", icon: SiNodedotjs },
@@ -314,8 +291,33 @@ export const DATA = {
         { name: "Render", icon: SiRender },
         { name: "Vercel", icon: SiVercel },
         { name: "Cloudflare", icon: SiCloudflare },
+        { name: "Automated Testing (pytest, Node test runner)", icon: Activity },
         { name: "Git", icon: SiGit },
         { name: "CI/CD", icon: SiGithubactions },
+      ],
+    },
+    {
+      category: "Automation & Integrations",
+      items: [
+        { name: "n8n (Workflows and Custom Nodes)", icon: Workflow },
+        { name: "Make (Custom Apps)", icon: SiMake },
+        { name: "Zapier (Platform CLI Apps)", icon: SiZapier },
+        { name: "REST APIs and Webhooks", icon: Network },
+        { name: "OAuth 2.0", icon: KeyRound },
+        { name: "MCP Servers", icon: Network },
+        { name: "Integration Testing", icon: Activity },
+      ],
+    },
+    {
+      category: "AI Engineering",
+      items: [
+        { name: "Claude Code and AI Coding Agents", icon: Bot },
+        { name: "Claude API", icon: SiAnthropic },
+        { name: "OpenAI API", icon: Icons.openai },
+        { name: "Agents and Tool Use", icon: BrainCircuit },
+        { name: "AI Privacy and Data Masking", icon: ShieldCheck },
+        { name: "AI Evaluation and Regression Tests", icon: Activity },
+        { name: "Vision and Multimodal Pipelines", icon: Clapperboard },
       ],
     },
   ],
@@ -331,7 +333,7 @@ export const DATA = {
         "A privacy filter that sits in front of AI models. It hides emails, phone numbers, card numbers, US Social Security numbers and secret keys (even when they are encoded or disguised) before the model reads the text, and keeps a record of every run.",
       impact:
         "Lets a team send customer messages, invoices and tickets to AI without handing over private data. Works with n8n, Make, Zapier, GitHub Actions, LangChain, MCP clients and plain HTTP.",
-      technologies: ["AI/LLM", "Privacy", "API Design", "Audit Logging", "Python", "TypeScript"],
+      technologies: ["Python", "TypeScript", "PostgreSQL", "Docker", "REST APIs", "pytest", "AI/LLM"],
       links: [
         {
           type: "Docs",
@@ -344,30 +346,6 @@ export const DATA = {
         to: "#08202a",
         accent: "#22d3ee",
         domain: "docs.vrymdor.com",
-        logo: "/logos/vrymdor.png",
-      },
-    },
-    {
-      title: "Vrymdor free tools",
-      href: "https://vrymdor.com/scan/",
-      dates: "Nov 2026 - Present",
-      active: true,
-      label: "Vrymdor product",
-      description:
-        "A free secret scanner for n8n workflows, a live masking playground and use-case demos that run in the browser, plus the Arena, where ten AI Rivals attack an isolated copy of the AI Node and the community sends them attack ideas.",
-      impact:
-        "Shows people what their own workflows leak, and how to fix it, without the workflow leaving their browser.",
-      technologies: ["TypeScript", "Next.js", "React", "Privacy", "Security"],
-      links: [
-        { type: "Scanner", href: "https://vrymdor.com/scan/", icon: <Icons.globe className={linkIcon} /> },
-        { type: "Playground", href: "https://vrymdor.com/playground/", icon: <Icons.globe className={linkIcon} /> },
-        { type: "Arena", href: "https://app.vrymdor.com/arena", icon: <Icons.globe className={linkIcon} /> },
-      ],
-      cover: {
-        from: "#0b0918",
-        to: "#1b1633",
-        accent: "#a78bfa",
-        domain: "vrymdor.com",
         logo: "/logos/vrymdor.png",
       },
     },
@@ -405,34 +383,6 @@ export const DATA = {
       },
     },
     {
-      title: "Make and Zapier Apps",
-      href: "https://vrymdor.com/developers/connect",
-      dates: "Nov 2026",
-      active: true,
-      label: "Integrations",
-      description:
-        "A Make custom app (an OAuth 2.0 client credentials connection, a governed action module with fields nested by action, and a universal API call module) and a Zapier app built with the Zapier Platform CLI (two actions and session auth), both sending each step through the Vrymdor AI Node.",
-      impact:
-        "Resolved all 14 items of Make's review, and the Zapier app passes Zapier's integration checks with no errors. Both apps are shared by invitation while the public listings are pending.",
-      resumeLine:
-        "A Make custom app with OAuth 2.0 client credentials and a Zapier CLI app, each tested against a live node.",
-      technologies: ["Make", "Zapier", "OAuth 2.0", "JavaScript", "REST APIs", "Integration Testing"],
-      links: [
-        {
-          type: "Guide",
-          href: "https://vrymdor.com/developers/connect",
-          icon: <BookOpenText className={linkIcon} />,
-        },
-      ],
-      cover: {
-        from: "#0d0a1f",
-        to: "#24104a",
-        accent: "#a78bfa",
-        domain: "vrymdor.com",
-        icon: Workflow,
-      },
-    },
-    {
       title: "Vrymdor MCP Server",
       href: "https://pypi.org/project/vrymdor-node/",
       dates: "Nov 2026",
@@ -460,55 +410,67 @@ export const DATA = {
       },
     },
     {
-      title: "Vrymdor Pathway Coach",
-      href: "https://coach.vrymdor.com",
-      dates: "Oct 2026",
-      active: true,
-      label: "Vrymdor product",
+      title: "Summarist",
+      href: "https://virtual-internship-umber.vercel.app",
+      dates: "Sep 2026",
+      active: false,
+      label: "Virtual internship",
       description:
-        "K-12 students practice an informational interview with an AI mentor, then get feedback on four interview skills and a printable \"What I learned\" card.",
-      impact:
-        "Mentor answers stay true to U.S. Bureau of Labor Statistics career data, and no accounts, cookies or student data are kept.",
-      technologies: ["Next.js", "TypeScript", "Claude API", "Python", "Privacy by Design"],
+        "A book-summary app where users read or listen to key ideas, save titles to a personal library and subscribe through Stripe.",
+      resumeLine:
+        "A book-summary app with Firebase sign-in, a personal library in Firestore and Stripe subscriptions, built in the FES Institute virtual internship.",
+      impact: "Covers sign-in, a saved library and a working subscription checkout from start to finish.",
+      technologies: ["Next.js", "TypeScript", "Redux Toolkit", "Firebase", "Stripe", "Tailwind CSS"],
       links: [
         {
           type: "Website",
-          href: "https://coach.vrymdor.com",
+          href: "https://virtual-internship-umber.vercel.app",
           icon: <Icons.globe className={linkIcon} />,
         },
-      ],
-      cover: {
-        from: "#07140f",
-        to: "#0d2a1c",
-        accent: "#34d399",
-        domain: "coach.vrymdor.com",
-        logo: "/logos/vrymdor.png",
-      },
-    },
-    {
-      title: "Light Beneath the Well",
-      href: "https://lightbeneaththewell.org",
-      dates: "Nov 2026 - Present",
-      active: true,
-      label: "Nonprofit product",
-      description:
-        "The website of a clean-water nonprofit in Uganda, where donors follow every well live from survey to water flowing. The field team posts updates from their phones, and the foundation reviews and publishes from a simple dashboard.",
-      impact:
-        "Turns each step of a well into a public update, so donors see exactly where their gift went, and the team in Uganda can report without any training.",
-      technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Product Design"],
-      links: [
         {
-          type: "Website",
-          href: "https://lightbeneaththewell.org",
-          icon: <Icons.globe className={linkIcon} />,
+          type: "Source",
+          href: "https://github.com/ernesthausmann15/Summarist",
+          icon: <Icons.github className={linkIcon} />,
         },
       ],
       cover: {
         from: "#04121f",
-        to: "#0a2a4a",
-        accent: "#e0b301",
-        domain: "lightbeneaththewell.org",
-        icon: Droplets,
+        to: "#032b44",
+        accent: "#2bd97c",
+        domain: "vercel.app",
+        icon: BookOpenText,
+      },
+    },
+    {
+      title: "Skinstric",
+      href: "https://skinstric-internship-nu-nine.vercel.app",
+      dates: "Sep 2026",
+      active: false,
+      label: "Virtual internship",
+      description:
+        "Built the frontend for an AI skincare onboarding platform, with a guided setup, a camera and photo-capture step, and a results screen that ranks age, sex and race estimates.",
+      resumeLine:
+        "The frontend for an AI skincare onboarding app: a guided setup, camera capture and ranked results from an AI service, built in the FES Institute virtual internship.",
+      impact: "Turns raw AI responses into clear, ranked lists that stay readable on any phone.",
+      technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+      links: [
+        {
+          type: "Website",
+          href: "https://skinstric-internship-nu-nine.vercel.app",
+          icon: <Icons.globe className={linkIcon} />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/ernesthausmann15/Skinstric-Internship",
+          icon: <Icons.github className={linkIcon} />,
+        },
+      ],
+      cover: {
+        from: "#121212",
+        to: "#2b2b2b",
+        accent: "#e5e5e5",
+        domain: "vercel.app",
+        icon: Activity,
       },
     },
     {
@@ -543,63 +505,109 @@ export const DATA = {
       },
     },
     {
-      title: "Skinstric",
-      href: "https://skinstric-internship-nu-nine.vercel.app",
-      dates: "Sep 2026",
-      active: false,
-      label: "Virtual internship",
+      title: "Vrymdor Pathway Coach",
+      href: "https://coach.vrymdor.com",
+      dates: "Oct 2026",
+      active: true,
+      label: "Vrymdor product",
       description:
-        "Built the frontend for an AI skincare onboarding platform, with a guided setup, a camera and photo-capture step, and a results screen that ranks age, sex and race estimates.",
-      impact: "Turns raw AI responses into clear, ranked lists that stay readable on any phone.",
-      technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+        "K-12 students practice an informational interview with an AI mentor, then get feedback on four interview skills and a printable \"What I learned\" card.",
+      resumeLine:
+        "A free career-practice tool for K-12 students: an AI mentor whose facts are checked in code against public labor data, with no stored student data.",
+      impact:
+        "Mentor answers stay true to U.S. Bureau of Labor Statistics career data, and no accounts, cookies or student data are kept.",
+      technologies: ["Next.js", "TypeScript", "Claude API", "Python", "Privacy by Design"],
       links: [
         {
           type: "Website",
-          href: "https://skinstric-internship-nu-nine.vercel.app",
+          href: "https://coach.vrymdor.com",
           icon: <Icons.globe className={linkIcon} />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/ernesthausmann15/Skinstric-Internship",
-          icon: <Icons.github className={linkIcon} />,
         },
       ],
       cover: {
-        from: "#121212",
-        to: "#2b2b2b",
-        accent: "#e5e5e5",
-        domain: "vercel.app",
-        icon: Activity,
+        from: "#07140f",
+        to: "#0d2a1c",
+        accent: "#34d399",
+        domain: "coach.vrymdor.com",
+        logo: "/logos/vrymdor.png",
       },
     },
     {
-      title: "Summarist",
-      href: "https://virtual-internship-umber.vercel.app",
-      dates: "Sep 2026",
-      active: false,
-      label: "Virtual internship",
+      title: "Make and Zapier Apps",
+      href: "https://vrymdor.com/developers/connect",
+      dates: "Nov 2026",
+      active: true,
+      label: "Integrations",
       description:
-        "A book-summary app where users read or listen to key ideas, save titles to a personal library and subscribe through Stripe.",
-      impact: "Covers sign-in, a saved library and a working subscription checkout from start to finish.",
-      technologies: ["Next.js", "TypeScript", "Redux Toolkit", "Firebase", "Stripe", "Tailwind CSS"],
+        "A Make custom app (an OAuth 2.0 client credentials connection, a governed action module with fields nested by action, and a universal API call module) and a Zapier app built with the Zapier Platform CLI (two actions and session auth), both sending each step through the Vrymdor AI Node.",
+      impact:
+        "Resolved all 14 items of Make's review, and the Zapier app passes Zapier's integration checks with no errors. Both apps are shared by invitation while the public listings are pending.",
+      resumeLine:
+        "A Make custom app with OAuth 2.0 client credentials and a Zapier CLI app, each tested against a live node.",
+      technologies: ["Make", "Zapier", "OAuth 2.0", "JavaScript", "REST APIs", "Integration Testing"],
+      links: [
+        {
+          type: "Guide",
+          href: "https://vrymdor.com/developers/connect",
+          icon: <BookOpenText className={linkIcon} />,
+        },
+      ],
+      cover: {
+        from: "#0d0a1f",
+        to: "#24104a",
+        accent: "#a78bfa",
+        domain: "vrymdor.com",
+        icon: Workflow,
+      },
+    },
+    {
+      title: "Light Beneath the Well",
+      href: "https://lightbeneaththewell.org",
+      dates: "Nov 2026 - Present",
+      active: true,
+      label: "Nonprofit product",
+      description:
+        "The website of a clean-water nonprofit in Uganda, where donors follow every well live from survey to water flowing. The field team posts updates from their phones, and the foundation reviews and publishes from a simple dashboard.",
+      impact:
+        "Turns each step of a well into a public update, so donors see exactly where their gift went, and the team in Uganda can report without any training.",
+      technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Product Design"],
       links: [
         {
           type: "Website",
-          href: "https://virtual-internship-umber.vercel.app",
+          href: "https://lightbeneaththewell.org",
           icon: <Icons.globe className={linkIcon} />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/ernesthausmann15/Summarist",
-          icon: <Icons.github className={linkIcon} />,
         },
       ],
       cover: {
         from: "#04121f",
-        to: "#032b44",
-        accent: "#2bd97c",
-        domain: "vercel.app",
-        icon: BookOpenText,
+        to: "#0a2a4a",
+        accent: "#e0b301",
+        domain: "lightbeneaththewell.org",
+        icon: Droplets,
+      },
+    },
+    {
+      title: "Vrymdor free tools",
+      href: "https://vrymdor.com/scan/",
+      dates: "Nov 2026 - Present",
+      active: true,
+      label: "Vrymdor product",
+      description:
+        "A free secret scanner for n8n workflows, a live masking playground and use-case demos that run in the browser, plus the Arena, where ten AI Rivals attack an isolated copy of the AI Node and the community sends them attack ideas.",
+      impact:
+        "Shows people what their own workflows leak, and how to fix it, without the workflow leaving their browser.",
+      technologies: ["TypeScript", "Next.js", "React", "Privacy", "Security"],
+      links: [
+        { type: "Scanner", href: "https://vrymdor.com/scan/", icon: <Icons.globe className={linkIcon} /> },
+        { type: "Playground", href: "https://vrymdor.com/playground/", icon: <Icons.globe className={linkIcon} /> },
+        { type: "Arena", href: "https://app.vrymdor.com/arena", icon: <Icons.globe className={linkIcon} /> },
+      ],
+      cover: {
+        from: "#0b0918",
+        to: "#1b1633",
+        accent: "#a78bfa",
+        domain: "vrymdor.com",
+        logo: "/logos/vrymdor.png",
       },
     },
     {

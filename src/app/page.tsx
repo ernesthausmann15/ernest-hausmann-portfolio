@@ -29,7 +29,7 @@ export default function Page() {
               <BlurFade delay={BLUR_FADE_DELAY}>
                 <span className="inline-flex w-fit items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
                   <ShieldCheck className="size-3.5 text-amber-500" aria-hidden />
-                  AI Automation & Integrations Engineer
+                  Software Developer · AI Integrations
                 </span>
               </BlurFade>
               <BlurFadeText
