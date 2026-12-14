@@ -34,7 +34,7 @@ function Row({ left, right }: { left: React.ReactNode; right: React.ReactNode })
 
 export default function ResumePage() {
   const featured = DATA.projects.filter((p) =>
-    ["Summarist", "Skinstric", "Vrymdor Pathway Coach"].includes(p.title)
+    ["Summarist", "Skinstric"].includes(p.title)
   );
   const skillLine = DATA.skills.map((g) => ({
     category: g.category,
