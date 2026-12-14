@@ -228,10 +228,10 @@ export const DATA = {
     {
       school: "Central Community College",
       href: "https://www.cccneb.edu",
-      degree: "Cybersecurity certificate coursework",
+      degree: "Certificate in Cybersecurity, in progress",
       logoUrl: "/logos/cccneb.png",
       start: "",
-      end: "In progress",
+      end: "Expected May 2027",
       detail:
         "Coursework in Python programming, Linux server administration and network security architecture.",
     },
