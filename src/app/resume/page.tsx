@@ -8,20 +8,19 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Resume",
-  description: `Resume of ${DATA.name}, software developer and founder of Vrymdor.`,
+  description: `Resume of ${DATA.name}, AI integrations and automation builder and founder of Vrymdor.`,
   alternates: { canonical: "/resume/" },
 };
 
 const RESUME_SUMMARY =
-  "I build web applications, APIs and AI integrations. At FES Institute I built React, Next.js and TypeScript projects, including the Skinstric virtual internship. At Vrymdor I designed and shipped a production product with AI coding agents (Claude Code), holding the code to my own specs, code reviews and automated tests, and I can explain and debug every part of it. I learn new tools fast and want to grow as a developer on a team that ships real software.";
+  "I build AI integrations and automations that connect business tools to AI with n8n, Make, Zapier and APIs, and keep customer data safe when AI reads it. At Vrymdor I launched a production privacy service for AI and built its n8n, Make, Zapier and MCP integrations, taking each through the platform's own review. I work with AI coding agents (Claude Code) and own the design, testing and troubleshooting. I bring a frontend bootcamp (React, Next.js, TypeScript), IT infrastructure experience and a cybersecurity certificate in progress, and I want to help a team automate real work with AI, safely.";
 
-// The printed resume's skills, matching the PDF; the website lists every skill with icons.
+// The resume's skills in short lines; the home page lists every skill with icons.
 const RESUME_SKILLS = [
-  { category: "Languages", items: "TypeScript, JavaScript, Python, SQL, HTML, CSS" },
-  { category: "Frameworks", items: "React, Next.js, Node.js, Express, Redux, Tailwind CSS, FastAPI" },
-  { category: "Data and APIs", items: "PostgreSQL, Supabase, Firebase, REST APIs, webhooks, OAuth 2.0, Stripe" },
-  { category: "Testing and Tools", items: "pytest, Node test runner, Git, Docker, CI/CD (GitHub Actions), Linux, Render, Vercel" },
-  { category: "AI and Automation", items: "Claude Code, Claude API, n8n, Make, Zapier" },
+  { category: "Automation and Integrations", items: "n8n (workflows and custom nodes), Make (custom apps), Zapier, REST APIs, webhooks, OAuth 2.0, MCP servers" },
+  { category: "AI", items: "Claude Code, Claude API, OpenAI API, agents and tool use, AI data privacy and masking" },
+  { category: "Security and Infrastructure", items: "Linux, network security, identity and MFA, Docker, Git, CI/CD (GitHub Actions), Render, Vercel" },
+  { category: "Languages and Data", items: "Python, TypeScript, JavaScript, SQL, React, Next.js, Node.js, PostgreSQL, Supabase, Firebase, Stripe" },
 ];
 
 function Heading({ children }: { children: React.ReactNode }) {

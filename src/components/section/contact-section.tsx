@@ -25,7 +25,7 @@ export default function ContactSection() {
       <div className="relative flex flex-col items-center gap-5 text-center">
         <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">Let&apos;s talk</h2>
         <p className="mx-auto max-w-lg text-balance text-muted-foreground">
-          I&apos;m open to software developer roles, especially work on integrations and AI features. The best way to reach me is by email at{" "}
+          I&apos;m open to AI integration, automation and implementation roles, remote or on site. The best way to reach me is by email at{" "}
           <a
             href={`mailto:${DATA.contact.email}`}
             className="rounded-sm text-blue-600 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:text-blue-400"
